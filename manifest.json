@@ -1,5 +1,80 @@
 [
  {
+  "key": "ai_vol4",
+  "title": "【AI生成BGM】ほのぼの・コミカルBGM 10曲パック",
+  "item": 9510229,
+  "kind": "bgm",
+  "price": 500,
+  "url": "https://ykz.booth.pm/items/9510229",
+  "tracks": [
+   {
+    "label": "ぽかぽか日和 I",
+    "file": "ai_vol4_01.mp3",
+    "sec": 18.0,
+    "full": 92
+   },
+   {
+    "label": "ぽかぽか日和 II",
+    "file": "ai_vol4_02.mp3",
+    "sec": 18.0,
+    "full": 90
+   },
+   {
+    "label": "こっそりいたずら I",
+    "file": "ai_vol4_03.mp3",
+    "sec": 18.0,
+    "full": 104
+   },
+   {
+    "label": "こっそりいたずら II",
+    "file": "ai_vol4_04.mp3",
+    "sec": 18.0,
+    "full": 92
+   },
+   {
+    "label": "のんびり日常 I",
+    "file": "ai_vol4_05.mp3",
+    "sec": 18.0,
+    "full": 140
+   },
+   {
+    "label": "のんびり日常 II",
+    "file": "ai_vol4_06.mp3",
+    "sec": 18.0,
+    "full": 152
+   },
+   {
+    "label": "まぬけな行進 I",
+    "file": "ai_vol4_07.mp3",
+    "sec": 18.0,
+    "full": 89
+   },
+   {
+    "label": "まぬけな行進 II",
+    "file": "ai_vol4_08.mp3",
+    "sec": 18.0,
+    "full": 81
+   },
+   {
+    "label": "ちいさな発見 I",
+    "file": "ai_vol4_09.mp3",
+    "sec": 18.0,
+    "full": 73
+   },
+   {
+    "label": "ちいさな発見 II",
+    "file": "ai_vol4_10.mp3",
+    "sec": 18.0,
+    "full": 71
+   }
+  ],
+  "n": 10,
+  "digest": {
+   "file": "ai_vol4_digest.mp3",
+   "sec": 166
+  }
+ },
+ {
   "key": "ai_vol3",
   "title": "【AI生成BGM】明るいVlog BGM 10曲パック",
   "item": 9048042,
