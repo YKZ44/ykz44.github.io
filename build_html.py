@@ -40,7 +40,7 @@ for e in m:
             html += u'<div class="tr" data-src="audio/%s"><button aria-label="再生">▶</button><span class="n">%02d</span><span>%s</span><span class="d">試聴%ds / 本編%d:%02d</span></div>' % (t['file'], i + 1, t['label'], int(t['sec']), t['full'] // 60, t['full'] % 60)
         html += u'</div><div class="note">上のプレイヤーは全曲ダイジェスト。各曲18秒の抜粋です。</div>'
     if e.get('marks'):
-        html += u'<div class="marks">' + u''.join(u'<button data-t="%s">%s</button>' % (k['t'], k['label']) for k in e['marks']) + u'</div><div class="note">タップで該当の音から再生（各1.6秒・モノラル96kbpsの試聴版）。</div>'
+        html += u'<div class="marks">' + u''.join(u'<button data-t="%s">%s</button>' % (k['t'], k['label']) for k in e['marks']) + u'</div><div class="note">タップで該当の音から再生（各%s秒%s・モノラル96kbpsの試聴版）。</div>' % (('%g' % e.get('clip', 1.6)), u'まで' if e.get('clip', 1.6) > 1.6 else u'')
     html += u'</section>\n'
 html += u'''</main>
 <footer>© YKZ ・ 試聴音源の転載・二次利用は禁止 ・ <a href="https://ykz.booth.pm/" style="color:var(--accent2)">ykz.booth.pm</a></footer>
