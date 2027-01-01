@@ -125,6 +125,81 @@
   "clip": 5.0
  },
  {
+  "key": "ai_trpg1",
+  "title": "【AI生成BGM】TRPGセッションBGM 場面別10曲【無料版あり】",
+  "item": 9605714,
+  "kind": "bgm",
+  "price": 300,
+  "url": "https://ykz.booth.pm/items/9605714",
+  "tracks": [
+   {
+    "label": "導入・いつもの朝",
+    "file": "ai_trpg1_01.mp3",
+    "sec": 18.0,
+    "full": 122
+   },
+   {
+    "label": "聞き込み・捜査",
+    "file": "ai_trpg1_02.mp3",
+    "sec": 18.0,
+    "full": 123
+   },
+   {
+    "label": "雨の洋館",
+    "file": "ai_trpg1_03.mp3",
+    "sec": 18.0,
+    "full": 202
+   },
+   {
+    "label": "資料調べ・図書館",
+    "file": "ai_trpg1_04.mp3",
+    "sec": 18.0,
+    "full": 138
+   },
+   {
+    "label": "怪異の気配",
+    "file": "ai_trpg1_05.mp3",
+    "sec": 18.0,
+    "full": 125
+   },
+   {
+    "label": "追跡・逃走",
+    "file": "ai_trpg1_06.mp3",
+    "sec": 18.0,
+    "full": 95
+   },
+   {
+    "label": "対峙・クライマックス",
+    "file": "ai_trpg1_07.mp3",
+    "sec": 18.0,
+    "full": 154
+   },
+   {
+    "label": "真相・告白",
+    "file": "ai_trpg1_08.mp3",
+    "sec": 18.0,
+    "full": 183
+   },
+   {
+    "label": "別れ・喪失",
+    "file": "ai_trpg1_09.mp3",
+    "sec": 18.0,
+    "full": 158
+   },
+   {
+    "label": "生還・エンディング",
+    "file": "ai_trpg1_10.mp3",
+    "sec": 18.0,
+    "full": 137
+   }
+  ],
+  "n": 10,
+  "digest": {
+   "file": "ai_trpg1_digest.mp3",
+   "sec": 166
+  }
+ },
+ {
   "key": "trpg_se1",
   "title": "TRPGセッション効果音素材集【全34音・無料版あり】ダイス・判定・探索・恐怖・戦闘・進行",
   "item": 9590118,
